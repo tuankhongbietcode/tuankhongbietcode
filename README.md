@@ -12,6 +12,41 @@ lab builds and home lab operations.
 
 ---
 
+### 🛡️ Published Security Advisories & Disclosures (16 Published)
+
+#### 🛍️ E-Commerce & Payment SDKs
+| Target / Repository | Advisory ID | Vulnerability Summary | Severity |
+| :--- | :--- | :--- | :--- |
+| **`congminh1254/shopee-sdk`** | [GHSA-jxr9-96r9-v98c](https://github.com/congminh1254/shopee-sdk/security/advisories/GHSA-jxr9-96r9-v98c) | Token storage writes access_token with world-readable permissions | **High** |
+| **`lehuygiang28/vnpay`** | [GHSA-8qrm-33xq-q6rg](https://github.com/lehuygiang28/vnpay/security/advisories/GHSA-8qrm-33xq-q6rg) | Fail-open response verification when `vnp_SecureHash` is absent | **Moderate** |
+| **`lehuygiang28/vnpay`** | [GHSA-24f3-hqw8-j3ff](https://github.com/lehuygiang28/vnpay/security/advisories/GHSA-24f3-hqw8-j3ff) | `verifyReturnUrl`/`verifyIpnCall` return `isSuccess:true` for unverified data | **Moderate** |
+
+#### 🏥 Healthcare & Client Security
+| Target / Repository | Advisory ID | Vulnerability Summary | Severity |
+| :--- | :--- | :--- | :--- |
+| **`smart-on-fhir/client-js`** | [GHSA-57q5-w2q7-jjgq](https://github.com/smart-on-fhir/client-js/security/advisories/GHSA-57q5-w2q7-jjgq) | Access token sent to servers other than the FHIR server | **Moderate** |
+| **`smart-on-fhir/client-js`** | [GHSA-88qp-9xrr-g5hm](https://github.com/smart-on-fhir/client-js/security/advisories/GHSA-88qp-9xrr-g5hm) | `iss` and `clientId` URL parameters override values configured in `authorize()` | **Moderate** |
+
+#### 💳 PayOS Open Source Ecosystem (11 Advisories)
+| Target / Repository | Advisory ID | Vulnerability Summary |
+| :--- | :--- | :--- |
+| **`payOSHQ/payos-checkout-react-lib`** | [GHSA-v238-c69x-9mmp](https://github.com/payOSHQ/payos-checkout-react-lib/security/advisories/GHSA-v238-c69x-9mmp) | Checkout iframe trusts unvalidated URLs and unbound postMessage |
+| **`payOSHQ/payos-lib-dotnet`** | [GHSA-2wmq-932c-mf92](https://github.com/payOSHQ/payos-lib-dotnet/security/advisories/GHSA-2wmq-932c-mf92) | Ambiguous webhook signature canonicalization allows field substitution |
+| **`payOSHQ/payos-lib-dotnet`** | [GHSA-pmp4-56f8-xwjc](https://github.com/payOSHQ/payos-lib-dotnet/security/advisories/GHSA-pmp4-56f8-xwjc) | API response signature verification fails open when signature is missing |
+| **`payOSHQ/payos-lib-php`** | [GHSA-h4qh-3qph-xfm6](https://github.com/payOSHQ/payos-lib-php/security/advisories/GHSA-h4qh-3qph-xfm6) | Ambiguous webhook signature canonicalization allows field substitution |
+| **`payOSHQ/payos-lib-php`** | [GHSA-fp4v-3mhm-pwjx](https://github.com/payOSHQ/payos-lib-php/security/advisories/GHSA-fp4v-3mhm-pwjx) | API response signature verification fails open when signature is missing |
+| **`payOSHQ/payos-lib-java`** | [GHSA-mc2r-v3x7-j5rv](https://github.com/payOSHQ/payos-lib-java/security/advisories/GHSA-mc2r-v3x7-j5rv) | Ambiguous webhook signature canonicalization allows field substitution |
+| **`payOSHQ/payos-lib-python`** | [GHSA-7w9h-f6cc-xjmw](https://github.com/payOSHQ/payos-lib-python/security/advisories/GHSA-7w9h-f6cc-xjmw) | Ambiguous webhook signature canonicalization allows field substitution |
+| **`payOSHQ/payos-lib-python`** | [GHSA-7884-9wf9-7vgm](https://github.com/payOSHQ/payos-lib-python/security/advisories/GHSA-7884-9wf9-7vgm) | API response signature verification fails open when signature is missing |
+| **`payOSHQ/payos-lib-golang`** | [GHSA-ghjh-8q98-fg8g](https://github.com/payOSHQ/payos-lib-golang/security/advisories/GHSA-ghjh-8q98-fg8g) | Ambiguous webhook signature canonicalization allows field substitution |
+| **`payOSHQ/payos-lib-node`** | [GHSA-6gcq-x2cf-jqw5](https://github.com/payOSHQ/payos-lib-node/security/advisories/GHSA-6gcq-x2cf-jqw5) | API response signature verification fails open when signature is missing |
+| **`payOSHQ/payos-lib-node`** | [GHSA-qrhp-2w9h-73m7](https://github.com/payOSHQ/payos-lib-node/security/advisories/GHSA-qrhp-2w9h-73m7) | Ambiguous webhook signature canonicalization allows field substitution |
+
+#### ⏳ Pending Publication
+- **NukeViet CMS 4.6.03:** 5 Security Advisories submitted ([GHSA-q8q4-hwpj-73rg](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-q8q4-hwpj-73rg), [GHSA-pww4-pxm4-p5pv](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-pww4-pxm4-p5pv), [GHSA-mcr4-jc3q-j89c](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-mcr4-jc3q-j89c), GHSA-2fa-step2, [GHSA-jr3h-w8ff-mhx6](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-jr3h-w8ff-mhx6)).
+
+---
+
 **Things I have actually done**
 
 - **Authorised web application assessment** — during my network internship I proposed
