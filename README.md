@@ -12,11 +12,12 @@ lab builds and home lab operations.
 
 ---
 
-### 🛡️ Published Security Advisories & Disclosures (16 Published)
+### 🛡️ Security Advisories & Public Disclosures
 
-#### 🛍️ E-Commerce & Payment SDKs
+#### 🛍️ E-Commerce, APIs & Payment SDKs
 | Target / Repository | Advisory ID | Vulnerability Summary | Severity |
 | :--- | :--- | :--- | :--- |
+| **`botble/api`** | [Release 2.1.24](https://github.com/botble/api/releases/tag/2.1.24) | Unauthenticated cross-account FCM device-token registration allows push notification takeover (`BOTBLE-API-01`, fixed in `2.1.24`, CVE pending) | **High** |
 | **`congminh1254/shopee-sdk`** | [GHSA-jxr9-96r9-v98c](https://github.com/congminh1254/shopee-sdk/security/advisories/GHSA-jxr9-96r9-v98c) | Token storage writes access_token with world-readable permissions | **High** |
 | **`lehuygiang28/vnpay`** | [GHSA-8qrm-33xq-q6rg](https://github.com/lehuygiang28/vnpay/security/advisories/GHSA-8qrm-33xq-q6rg) | Fail-open response verification when `vnp_SecureHash` is absent | **Moderate** |
 | **`lehuygiang28/vnpay`** | [GHSA-24f3-hqw8-j3ff](https://github.com/lehuygiang28/vnpay/security/advisories/GHSA-24f3-hqw8-j3ff) | `verifyReturnUrl`/`verifyIpnCall` return `isSuccess:true` for unverified data | **Moderate** |
@@ -42,8 +43,9 @@ lab builds and home lab operations.
 | **`payOSHQ/payos-lib-node`** | [GHSA-6gcq-x2cf-jqw5](https://github.com/payOSHQ/payos-lib-node/security/advisories/GHSA-6gcq-x2cf-jqw5) | API response signature verification fails open when signature is missing |
 | **`payOSHQ/payos-lib-node`** | [GHSA-qrhp-2w9h-73m7](https://github.com/payOSHQ/payos-lib-node/security/advisories/GHSA-qrhp-2w9h-73m7) | Ambiguous webhook signature canonicalization allows field substitution |
 
-#### ⏳ Pending Publication
-- **NukeViet CMS 4.6.03:** 5 Security Advisories submitted ([GHSA-q8q4-hwpj-73rg](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-q8q4-hwpj-73rg), [GHSA-pww4-pxm4-p5pv](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-pww4-pxm4-p5pv), [GHSA-mcr4-jc3q-j89c](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-mcr4-jc3q-j89c), GHSA-2fa-step2, [GHSA-jr3h-w8ff-mhx6](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-jr3h-w8ff-mhx6)).
+#### ⏳ Accepted / Patched (Awaiting Advisory / CVE)
+- **`nukeviet/nukeviet` (NukeViet CMS):** [GHSA-jr3h-w8ff-mhx6](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-jr3h-w8ff-mhx6) — Missing authorization in comment attachment download (**Moderate**, CVSS 5.3; accepted & fixed in `4.6.04`, credited in changelog, awaiting public release).
+- **`vinsoc-cyber/VulnHunterX` (VinSOC):** 6 security findings (`VHX-01`–`VHX-06`, path traversal & input validation hardening) confirmed and patched by maintainer in `v1.0.2`.
 
 ---
 
