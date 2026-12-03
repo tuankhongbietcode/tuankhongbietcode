@@ -14,6 +14,11 @@ lab builds and home lab operations.
 
 ### 🛡️ Security Advisories & Public Disclosures
 
+#### 🔴 Official CVEs & Enterprise Advisories
+| Target / Organization | CVE / Advisory ID | Vulnerability Summary | Severity |
+| :--- | :--- | :--- | :--- |
+| **Red Hat (`rhsm-subscriptions`)** | [CVE-2026-142124](https://access.redhat.com/security/cve/CVE-2026-142124) | SQL injection in `EventRecordRepository.findConflictingEvents` (credited as Vo Le Anh Tuan) | **Important (CVSS 8.8)** |
+
 #### 🛍️ E-Commerce, APIs & Payment SDKs
 | Target / Repository | Advisory ID | Vulnerability Summary | Severity |
 | :--- | :--- | :--- | :--- |
