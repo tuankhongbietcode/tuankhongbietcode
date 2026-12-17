@@ -19,6 +19,12 @@ lab builds and home lab operations.
 | :--- | :--- | :--- | :--- |
 | **Red Hat (`rhsm-subscriptions`)** | [CVE-2026-142124](https://access.redhat.com/security/cve/CVE-2026-142124) | SQL injection in `EventRecordRepository.findConflictingEvents` (credited as Vo Le Anh Tuan) | **Important (CVSS 8.8)** |
 
+#### 🏛️ Government & Academic Acknowledgements
+| Target / Organization | Reference | Summary |
+| :--- | :--- | :--- |
+| **NL Wallet (`MinBZK/nl-wallet`, Dutch Ministry of the Interior / Logius — via NCSC-NL)** | [v0.8.0 Release Notes](https://github.com/MinBZK/nl-wallet/blob/main/wallet_docs/release-notes/v0.8.0.md#bug-fixes) | Admin Portal OIDC PKCE `code_verifier` not bound to browser cookie session (login CSRF); fixed in `v0.8.0`, credited as Vo Le Anh Tuan (`NCSC-NL #875436`) |
+| **Harvard Dataverse (`IQSS/dataverse`)** | [PR #12990](https://github.com/IQSS/dataverse/pull/12990) | Confirmed security reports (`#435084`, `#435085`); LDNInbox IP-checking fix submitted in PR `#12990` (awaiting release; credit confirmed for official release notes) |
+
 #### 🛍️ E-Commerce, APIs & Payment SDKs
 | Target / Repository | Advisory ID | Vulnerability Summary | Severity |
 | :--- | :--- | :--- | :--- |
@@ -50,6 +56,8 @@ lab builds and home lab operations.
 
 #### ⏳ Accepted / Patched (Awaiting Advisory / CVE)
 - **`nukeviet/nukeviet` (NukeViet CMS):** [GHSA-jr3h-w8ff-mhx6](https://github.com/nukeviet/nukeviet/security/advisories/GHSA-jr3h-w8ff-mhx6) — Missing authorization in comment attachment download (**Moderate**, CVSS 5.3; accepted & fixed in `4.6.04`, credited in changelog, awaiting public release).
+- **DIGG (Agency for Digital Government, Sweden):** Confirmed valid security finding plus one hardening item in wallet infrastructure (technical details withheld pending remediation).
+- **RIA (Information System Authority, Estonia):** Confirmed finding (`RK-419983`, scheduled for removal in the next release; technical details withheld pending fix).
 - **`vinsoc-cyber/VulnHunterX` (VinSOC):** 6 security findings (`VHX-01`–`VHX-06`, path traversal & input validation hardening) confirmed and patched by maintainer in `v1.0.2`.
 
 ---
