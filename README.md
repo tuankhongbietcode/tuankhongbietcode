@@ -11,7 +11,8 @@ HTB Certified Penetration Testing Specialist (CPTS) track.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vlat273-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vlat273/)
 
 > **Disclosure record:** 1 CVE (Red Hat, CVSS 8.8) · 16 published GitHub Security Advisories
-> across 10 repositories · credited in Dutch government (NL Wallet) release notes.
+> across 10 repositories · credited in Dutch government (NL Wallet) release notes ·
+> WHO Vulnerability Hall of Fame (4 accepted reports).
 
 ---
 
@@ -57,6 +58,12 @@ when the signature is missing.
 
 <br>
 
+- **World Health Organization** — four reports in Go.Data (`GoDataSource-API`) accepted;
+  added to the WHO Vulnerability Hall of Fame (page update pending).
+- **Joomla! Security Strike Team** — confirmed finding; fix in testing for supported branches,
+  credit in the upcoming advisory and CVE record. Details withheld until release.
+- **Open Government Products (Singapore)** — SSRF guard bypass in `opengovsg/plumber`,
+  fixed in [PR #2719](https://github.com/opengovsg/plumber/pull/2719).
 - **Harvard Dataverse** (`IQSS/dataverse`) — two confirmed reports (`#435084`, `#435085`);
   the maintainers' LDNInbox IP-checking fix is in [PR #12990](https://github.com/IQSS/dataverse/pull/12990), credit confirmed for the release notes.
 - **NukeViet CMS** — missing authorisation on comment-attachment download (Moderate, CVSS 5.3);
