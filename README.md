@@ -102,6 +102,7 @@ when the signature is missing.
 ## 🧰 Toolbox
 
 **Security:** web app testing · threat modeling · Splunk · Sysmon · detection engineering<br>
+**Offensive (lab):** Burp Suite · Nmap · ffuf · NetExec · BloodHound · Impacket · Kerbrute · Wireshark<br>
 **Infrastructure:** Cisco routing & switching · firewalls · VPN · VMware ESXi · EVE-NG<br>
 **Code:** Python · JavaScript / TypeScript · PHP · React · Node.js / Express · Supabase · SQL
 
